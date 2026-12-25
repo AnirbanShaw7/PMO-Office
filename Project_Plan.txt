@@ -1,0 +1,3 @@
+Project: PMO Office Tracking
+Objective: Maintain project tracking information in one shared repository
+Next step: Review and update inventory details.
